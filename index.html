@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AMB Tutors</title>
+<meta name="claude:search" content="Website for AMB Tutors, a math and test prep tutoring business. Families can find a tutor for math from arithmetic to Calculus 1 or for the SAT, ACT and HSPT, and tutors can apply to join. Shows a climbing staircase of math courses, how it works, hiring, questions and a contact form that prepares a message to email. Sunny yellow and deep blue with an illustrated homework table.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap">
+<style>
+/* Pencil yellow leads, ink blue supports, eraser pink is the accent. At night the room goes blue and the lamp stays on. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141a3a);--ink:light-dark(#1b2757,#f6f1e2);--soft:light-dark(#48527d,#c3c8e4);--sun:light-dark(#ffcf4a,#222c60);--deep:light-dark(#1f2d6b,#0d1230);--pink:#ff8f9c;--sky:light-dark(#cfeaf9,#27407a);--blush:light-dark(#ffe0e2,#55305a);--card:light-dark(#ffffff,#1d2550);--line:light-dark(#8d95b8,#6d78ad);--btn:light-dark(#1f2d6b,#ffcf4a);--btnt:light-dark(#ffffff,#1b2757);--wood:light-dark(#c9793f,#8a4f2b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,"Trebuchet MS",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,"Trebuchet MS",sans-serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(30px,4vw,42px)}h3{font-size:22px}
+p{margin:0;max-width:62ch}a{color:inherit}
+.band{padding-block:clamp(48px,7vw,88px)}.in{width:min(1240px,100% - max(10vw,32px));margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border-radius:99px;border:2px solid var(--btn);background:var(--btn);color:var(--btnt);font:700 17px/1.2 Nunito,sans-serif;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border-color:var(--ink)}.btn:hover{transform:translateY(-2px)}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{background:var(--sun);overflow:hidden}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:6px 24px;padding-block:18px}
+.logo{display:flex;align-items:center;gap:10px;font:600 23px Fredoka,sans-serif;text-decoration:none;margin-right:auto}
+nav{display:flex;flex-wrap:wrap;gap:0 22px}nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:none}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px;align-items:end}
+.say{align-self:center;padding-block:32px 48px;display:grid;gap:20px}.say p{font-size:19px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.top svg{display:block;width:100%;overflow:visible;position:relative;z-index:1}
+.table{height:clamp(34px,5vw,60px);background:var(--wood);border-top:7px solid light-dark(#e39a5c,#a86638)}
+.note{font-size:14px!important}
+@media(max-width:760px){.top{grid-template-columns:minmax(0,1fr);gap:0}.say{padding-block:20px 20px}.top svg{max-width:520px;margin-inline:auto}nav{gap:0 18px}}
+</style>
+<div class="hero" id="top">
+<header class="in">
+<a class="logo" href="#top"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#1f2d6b"/><path d="M8 26l2-7L21 8l5 5-11 11z" fill="#ffcf4a"/><path d="M21 8l2-2q1-1 2 0l3 3q1 1 0 2l-2 2z" fill="#ff8f9c"/><path d="M8 26l2-7 5 5z" fill="#fff"/></svg>AMB Tutors</a>
+<nav aria-label="Main"><a href="#subjects">Math</a><a href="#tests">Test prep</a><a href="#how">How it works</a><a href="#tutors">Become a tutor</a><a href="#questions">Questions</a><a href="#contact">Contact</a></nav>
+</header>
+<div class="in top">
+<div class="say">
+<h1>Math tutoring through Calculus 1, plus SAT, ACT and HSPT prep</h1>
+<p>One-on-one help from a patient tutor who works at your child's pace, whether they're stuck on fractions or getting ready for test day.</p>
+<div class="acts"><a class="btn" href="#contact" data-role="family">Find a tutor</a><a class="btn alt" href="#contact" data-role="tutor">Apply to tutor</a></div>
+<p class="note">Email and phone number are samples until the real ones are added.</p>
+</div>
+<svg viewBox="0 0 700 500" role="img" aria-label="A tutor and a child working through a notebook together at a table">
+<!-- window -->
+<rect x="40" y="40" width="190" height="210" rx="16" fill="#fff"/><rect x="54" y="54" width="162" height="182" rx="6" style="fill:light-dark(#9fd8f5,#3a5597)"/>
+<circle cx="176" cy="96" r="22" style="fill:light-dark(#fff3b8,#f4edcf)"/><path d="M54 190q40-44 84-16t78-14v76H54z" style="fill:light-dark(#69b98a,#2b5c62)"/><path d="M54 214q60-30 162 2v20H54z" style="fill:light-dark(#459c70,#1f484f)"/>
+<path d="M135 54v182M54 145h162" stroke="#fff" stroke-width="9"/><rect x="28" y="244" width="214" height="16" rx="8" fill="#fff"/><path d="M28 254h214q0 6-8 6H36q-8 0-8-6z" fill="#d9deef"/>
+<!-- shelf -->
+<g><rect x="452" y="150" width="220" height="14" rx="5" fill="#c9793f"/><rect x="452" y="158" width="220" height="6" rx="3" fill="#9d5828"/>
+<rect x="470" y="78" width="26" height="72" rx="4" fill="#ff8f9c"/><rect x="470" y="92" width="26" height="8" fill="#fff"/><rect x="499" y="66" width="30" height="84" rx="4" fill="#3f63c9"/><rect x="499" y="128" width="30" height="7" fill="#ffcf4a"/><rect x="532" y="84" width="22" height="66" rx="4" fill="#fff"/><path d="M562 150l15-70 24 5-14 65z" fill="#459c70"/>
+<circle cx="636" cy="112" r="28" fill="#5cb6e3"/><path d="M616 100q12-14 22-4t-8 18-14-14zM640 122q14-6 18 2-8 14-16 12z" fill="#69b98a"/><path d="M636 140v6M620 150h32" stroke="#1f2d6b" stroke-width="7" stroke-linecap="round"/></g>
+<!-- tutor -->
+<path d="M150 505q-8-190 60-214 56-18 108 4 58 28 50 210z" fill="#3f63c9"/><path d="M318 295q58 28 50 210h-44q10-130-22-214z" fill="#3050ab"/>
+<path d="M236 250h56v44q-28 26-56 0z" fill="#7a4a30"/><path d="M226 286q38 40 78 0l8 10q-46 50-94 0z" fill="#fff"/>
+<path d="M196 196q-22-108 66-112 92 0 72 116-6 34-22 46H216q-16-16-20-50z" fill="#2a1a1c"/>
+<ellipse cx="265" cy="196" rx="54" ry="62" fill="#95603f"/><path d="M210 184q4-66 58-64 48 2 52 62-26-8-42-34-20 32-68 36z" fill="#2a1a1c"/>
+<g fill="none" stroke="#1b2757" stroke-width="4"><circle cx="248" cy="200" r="15"/><circle cx="291" cy="202" r="15"/><path d="M263 201h13"/></g><circle cx="251" cy="202" r="4.500" fill="#1b1520"/><circle cx="294" cy="204" r="4.500" fill="#1b1520"/><path d="M254 228q18 18 34 2" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+<!-- child -->
+<path d="M388 505q-6-122 42-138 44-14 86 2 44 20 40 136z" fill="#ff8f9c"/><path d="M516 369q44 20 40 136h-36q6-90-18-140z" fill="#ea7280"/>
+<g stroke="#fff" stroke-width="9" opacity=".75"><path d="M394 430h158M390 462h166"/></g>
+<path d="M450 340h42v30q-20 18-42 0z" fill="#dc9f78"/>
+<path d="M412 292q-12-78 58-80 74 0 62 80l-8 24H420z" fill="#a8481f"/><circle cx="414" cy="252" r="24" fill="#a8481f"/><circle cx="528" cy="252" r="24" fill="#a8481f"/>
+<ellipse cx="470" cy="298" rx="50" ry="52" fill="#f3c09b"/><path d="M420 288q6-54 52-54 44 2 50 52-50 4-66-26-10 24-36 28z" fill="#a8481f"/>
+<circle cx="450" cy="304" r="5" fill="#1b1520"/><circle cx="486" cy="304" r="5" fill="#1b1520"/><circle cx="436" cy="320" r="8" fill="#ff8f9c" opacity=".7"/><circle cx="501" cy="320" r="8" fill="#ff8f9c" opacity=".7"/><path d="M454 322q14 16 28 0" fill="none" stroke="#8e3d2b" stroke-width="5" stroke-linecap="round"/>
+<!-- things on the table -->
+<ellipse cx="384" cy="522" rx="132" ry="13" fill="#000" opacity=".16"/>
+<path d="M262 512l28-50q52-12 92 6l2 50q-50-20-122-6z" fill="#fff"/><path d="M506 512l-28-50q-52-12-96 6l2 50q52-20 122-6z" fill="#edf1fb"/><path d="M322 492l44 5V470z" fill="#ffcf4a" stroke="#1f2d6b" stroke-width="3" stroke-linejoin="round"/><path d="M402 466v32l42-5" fill="none" stroke="#1f2d6b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M406 492q20-1 26-24" fill="none" stroke="#e2483d" stroke-width="4" stroke-linecap="round"/>
+<path d="M186 420q-12 74 46 78 40 0 78-12" fill="none" stroke="#3050ab" stroke-width="36" stroke-linecap="round"/><circle cx="318" cy="484" r="17" fill="#95603f"/>
+<path d="M534 430q18 60-28 66-24 2-44-6" fill="none" stroke="#ea7280" stroke-width="28" stroke-linecap="round"/><path d="M430 500l42-62 9 6-42 62-11 5z" fill="#ffcf4a" stroke="#1b2757" stroke-width="2"/><circle cx="455" cy="484" r="15" fill="#f3c09b"/>
+<path d="M590 440h64l-6 78h-52z" fill="#5cb6e3"/><path d="M632 440h22l-6 78h-18z" fill="#3a95c4"/><g stroke-width="10" stroke-linecap="round"><path d="M606 438l-10-62" stroke="#ff8f9c"/><path d="M622 438v-78" stroke="#459c70"/><path d="M638 438l12-58" stroke="#fff"/></g>
+<path d="M66 484h96v34H66z" fill="#459c70"/><path d="M56 456h100v28H56z" fill="#ff8f9c"/><path d="M66 502h96M56 470h100" stroke="#fff" stroke-width="5"/><circle cx="106" cy="432" r="25" fill="#e2483d"/><path d="M106 410q0-14 10-18" stroke="#6b3a1c" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M112 402q14-12 24-2-12 12-24 2z" fill="#459c70"/>
+</svg>
+</div>
+<div class="table"></div>
+</div>
+
+<style>
+.lead{color:var(--soft);font-size:19px;margin-top:14px}
+.climb{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));align-items:end}
+.climb li{min-height:calc(170px + var(--i)*34px);padding:18px 12px;background:#ffcf4a;color:#1b2757;border-top:9px solid #1f2d6b}
+.climb li:nth-child(even){background:#ffdf85}.climb li:first-child{border-radius:0 0 0 22px}.climb li:last-child{background:#ff8f9c;border-radius:0 0 22px 0}
+.climb h3{font-size:clamp(17px,1.65vw,22px)}.climb p{font-size:15px;line-height:1.4;margin-top:8px}
+.tests{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:32px}
+.tests article{border-radius:26px;padding:28px;background:#a9dcf5;color:#1b2757;display:grid;gap:12px;align-content:start}
+.tests h3{font-size:44px}.tests b{font-size:18px}
+@media(max-width:900px){.climb{grid-template-columns:minmax(0,1fr);margin-top:28px}.climb li{min-height:0;width:calc(58% + var(--i)*7%);padding:12px 18px;border-top:0;border-left:9px solid #1f2d6b}.climb li:first-child{border-radius:0 18px 0 0}.climb li:last-child{border-radius:0 0 18px 0}.climb p{margin-top:3px}.climb h3{font-size:20px}}
+@media(max-width:760px){.tests{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="subjects"><div class="in">
+<h2>Every step of math, up to Calculus 1</h2>
+<p class="lead">We start wherever your child is, fill in what's missing, and climb from there.</p>
+<ol class="climb">
+<li style="--i:0"><h3>Arithmetic</h3><p>Fractions, decimals, word problems</p></li>
+<li style="--i:1"><h3>Pre-algebra</h3><p>Ratios, integers, first equations</p></li>
+<li style="--i:2"><h3>Algebra 1</h3><p>Lines, systems, quadratics</p></li>
+<li style="--i:3"><h3>Geometry</h3><p>Proofs, triangles, circles</p></li>
+<li style="--i:4"><h3>Algebra 2</h3><p>Functions, logs, polynomials</p></li>
+<li style="--i:5"><h3>Precalculus</h3><p>Trigonometry and advanced functions</p></li>
+<li style="--i:6"><h3>Calculus 1</h3><p>Limits, derivatives, first integrals</p></li>
+</ol></div></section>
+<section class="band" id="tests" style="padding-top:0"><div class="in">
+<h2>Test prep for the big ones</h2>
+<p class="lead">Practice questions, pacing and a plan built around the test date.</p>
+<div class="tests">
+<article><h3>SAT</h3><b>For college applications</b><p>Work on the question types that cost the most points, and get comfortable with the digital format.</p></article>
+<article><h3>ACT</h3><b>For college applications</b><p>Build speed and accuracy section by section. Not sure whether to take the ACT or SAT? We can talk it through.</p></article>
+<article><h3>HSPT</h3><b>For 8th graders applying to high school</b><p>Prepare for the placement test many Catholic high schools use, including its quantitative and math sections.</p></article>
+</div></div></section>
+
+<style>
+.how{background:var(--sky)}
+.steps{list-style:none;margin:36px 0 32px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.steps li{padding:46px 22px 0 0;position:relative}
+.steps li::before{content:"";position:absolute;top:10px;left:0;right:0;height:10px;background:#ffcf4a}
+.steps li::after{content:"";position:absolute;top:0;left:0;width:30px;height:30px;border-radius:50%;background:var(--card);border:7px solid light-dark(#1f2d6b,#ff8f9c)}
+.steps li:last-child::before{border-radius:0 9px 9px 0}
+.steps p{margin-top:8px}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}.steps li{padding:0 0 28px 50px}.steps li::before{top:0;bottom:0;left:10px;right:auto;width:10px;height:auto}.steps li:last-child{padding-bottom:0}}
+</style>
+<section class="band how" id="how"><div class="in">
+<h2>How families get started</h2>
+<ol class="steps">
+<li><h3>Tell us about your child</h3><p>Share their grade, their math class or test, and what's been tricky.</p></li>
+<li><h3>Have a quick chat</h3><p>We talk through goals, schedule and rates before you decide.</p></li>
+<li><h3>Meet your tutor</h3><p>We suggest someone who suits your child's course and personality.</p></li>
+<li><h3>Learn week by week</h3><p>Sessions follow classwork or the test plan, and you hear how things are going.</p></li>
+</ol>
+<a class="btn" href="#contact" data-role="family">Tell us about your child</a>
+</div></section>
+
+<style>
+.hire{background:var(--deep);color:#fff}
+.hire .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:center}
+.hire .txt{display:grid;gap:20px;justify-items:start}.hire .txt p{font-size:19px}
+.paper{background:#fff;color:#1b2757;border-radius:10px;padding:34px 30px 30px 62px;position:relative;transform:rotate(1.2deg);background-image:linear-gradient(90deg,transparent 43px,#ff8f9c 43px,#ff8f9c 45px,transparent 45px)}
+.paper::before{content:"";position:absolute;top:-14px;left:50%;width:110px;height:30px;margin-left:-55px;background:#ffcf4a;transform:rotate(-2deg)}
+.paper ul{list-style:none;padding:0;margin:14px 0 26px}.paper li{padding:9px 0 9px 32px;border-bottom:2px solid #cfe0f5;position:relative}
+.paper li::before{content:"";position:absolute;left:4px;top:13px;width:8px;height:15px;border:solid #d63f55;border-width:0 4px 4px 0;transform:rotate(42deg)}
+.paper p+p{margin-top:8px}
+.hire .btn{background:#ffcf4a;border-color:#ffcf4a;color:#1b2757}
+@media(max-width:760px){.hire .in{grid-template-columns:minmax(0,1fr)}.paper{padding-right:20px;transform:none}}
+</style>
+<section class="band hire" id="tutors"><div class="in">
+<div class="txt"><h2>We're hiring math and test prep tutors</h2>
+<p>If you can make algebra click or calm someone down before the SAT, we'd like to meet you. Tell us which courses and tests you teach best and when you're free.</p>
+<a class="btn" href="#contact" data-role="tutor">Apply to tutor</a></div>
+<div class="paper"><h3>What we look for</h3>
+<ul><li>Confidence in math, the SAT, ACT or HSPT</li><li>Patience and a warm way with kids</li><li>Reliable, on-time and easy to reach</li><li>Clear updates for parents</li></ul>
+<h3>What happens after you apply</h3>
+<p style="margin-top:10px">We read your application, set up a conversation, and ask you to walk us through a short sample lesson.</p><p>Then we match you with a first student.</p></div>
+</div></section>
+
+<style>
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:32px clamp(32px,6vw,90px)}
+details{border-bottom:2px solid light-dark(#dfe3f1,#3a4478)}details:first-child{border-top:2px solid light-dark(#dfe3f1,#3a4478)}
+summary{cursor:pointer;padding:18px 40px 18px 0;font:600 20px/1.3 Fredoka,sans-serif;list-style:none;position:relative}summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:12px;font-size:28px;line-height:1.3}details[open] summary::after{content:"\2013"}
+details p{padding-bottom:20px}
+@media(max-width:760px){.faq{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="questions"><div class="in faq">
+<div><h2>Questions parents ask</h2><p class="lead">Something else on your mind? <a href="#contact" data-role="family">Send us a note</a>.</p></div>
+<div>
+<details open><summary>How do you choose a tutor for my child?</summary><p>We start with the math course or test, then look at schedule and personality. A nervous 5th grader and a calculus student usually need different people.</p></details>
+<details><summary>What if it isn't the right fit?</summary><p>Tell us. We'll talk about what isn't working and suggest another tutor.</p></details>
+<details><summary>Where do sessions happen?</summary><p>Online or in person, depending on where you live and which tutor you're matched with. Let us know your preference in the form.</p></details>
+<details><summary>How much does it cost?</summary><p>Rates depend on the course or test and how often you meet. We'll go over them in the first chat, before you commit to anything.</p></details>
+<details><summary>My child isn't behind. Is tutoring still useful?</summary><p>Yes. Some students come to get ahead in math, aim for a higher test score or get ready for next year's class.</p></details>
+<details><summary>When should we start test prep?</summary><p>Earlier is easier, since it leaves room for practice tests and review. Tell us the test date and we'll suggest a schedule that fits the time you have.</p></details>
+</div></div></section>
+
+<style>
+.talk{background:var(--blush)}.talk .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:32px clamp(32px,6vw,90px);align-items:start}
+.reach{margin-top:26px;display:grid;gap:14px}.reach b{display:block;font:600 21px Fredoka,sans-serif;overflow-wrap:anywhere}
+form{background:var(--card);border-radius:26px;padding:clamp(20px,3vw,36px);display:grid;gap:20px}
+fieldset{border:0;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}fieldset[hidden]{display:none}
+legend{font:600 21px Fredoka,sans-serif;padding:0;margin-bottom:12px}
+label{display:grid;gap:6px;font-weight:700;align-content:start}.wide{grid-column:1/-1}
+input,select,textarea{width:100%;min-height:48px;padding:10px 14px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:16px Nunito,sans-serif}
+textarea{min-height:110px;resize:vertical}
+.pick label{display:flex;align-items:center;gap:10px;min-height:54px;padding:8px 16px;border:2px solid var(--line);border-radius:14px;cursor:pointer;line-height:1.25}
+.pick input{width:20px;min-height:20px;height:20px;flex:none;accent-color:#d63f55;margin:0}
+.pick label:has(:checked){background:#ffcf4a;color:#1b2757;border-color:#1f2d6b}
+#done{border-top:2px dashed var(--line);padding-top:20px;display:grid;gap:14px}#done[hidden]{display:none}
+#msg{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg);border-radius:12px;padding:16px;margin:0;font:16px/1.5 Nunito,sans-serif}
+footer{background:var(--deep);color:#fff;padding-block:34px}footer .in{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center}footer .logo{margin-right:auto}
+@media(max-width:760px){.talk .in{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){fieldset{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band talk" id="contact"><div class="in">
+<div><h2>Let's talk</h2><p style="margin-top:14px;font-size:19px">Families and future tutors both start here.</p>
+<div class="reach"><div>Email<b><a href="mailto:hello@example.com">hello@example.com</a></b></div><div>Phone<b><a href="tel:+15555550142">(555) 555-0142</a></b></div></div></div>
+<form id="form">
+<fieldset class="pick"><legend>What brings you here?</legend>
+<label><input type="radio" name="role" id="r-family" value="family" checked>I need a tutor</label>
+<label><input type="radio" name="role" id="r-tutor" value="tutor">I want to be a tutor</label></fieldset>
+<fieldset><label>Your name<input id="name" autocomplete="name" required></label><label>Email<input id="email" type="email" autocomplete="email" required></label></fieldset>
+<fieldset id="f-family">
+<label>Child's grade<select id="grade"><option>Kindergarten to grade 5</option><option>Grades 6 to 8</option><option>Grades 9 to 12</option></select></label>
+<label>Math course or test<select id="subject"><option>Arithmetic</option><option>Pre-algebra</option><option>Algebra 1</option><option>Geometry</option><option>Algebra 2</option><option>Precalculus</option><option>Calculus 1</option><option>SAT prep</option><option>ACT prep</option><option>HSPT prep</option><option>Not sure yet</option></select></label>
+<label>Session preference<select id="place"><option>No preference</option><option>Online</option><option>In person</option></select></label>
+<label>Best times<input id="times" placeholder="Weekdays after 4"></label></fieldset>
+<fieldset id="f-tutor" hidden disabled>
+<label>Courses and tests you teach<input id="teach" placeholder="Algebra 2, SAT…" required></label>
+<label>Grades you prefer<select id="levels"><option>Any grade</option><option>Kindergarten to grade 5</option><option>Grades 6 to 8</option><option>Grades 9 to 12</option></select></label>
+<label class="wide">When are you available?<input id="avail" placeholder="Mondays and Wednesdays, 3 to 7"></label></fieldset>
+<label><span id="more-l">What would you like help with?</span><textarea id="more"></textarea></label>
+<button class="btn" id="go">Prepare my message</button>
+<div id="done" hidden tabindex="-1" aria-live="polite"><h3>Your message is ready</h3><p>It hasn't been sent yet. Open it in your email app, or copy it and email it to <b>hello@example.com</b>.</p><pre id="msg"></pre><div class="acts"><a class="btn" id="mail" href="#contact">Open in email</a><button type="button" class="btn alt" id="copy">Copy message</button></div></div>
+</form>
+</div></section>
+<footer><div class="in"><a class="logo" href="#top">AMB Tutors</a><a href="#subjects">Math</a><a href="#tests">Test prep</a><a href="#tutors">Become a tutor</a><a href="#contact">Contact</a></div></footer>
+
+<script>
+{
+// Change the inbox here (and in the contact section above).
+const inbox='hello@example.com';
+const $=i=>document.getElementById(i);
+const role=()=>$('r-tutor').checked?'tutor':'family';
+function show(){
+  const t=role()==='tutor';
+  $('f-family').hidden=$('f-family').disabled=t;
+  $('f-tutor').hidden=$('f-tutor').disabled=!t;
+  $('more-l').textContent=t?'Tell us about your experience':'What would you like help with?';
+}
+$('form').addEventListener('input',()=>{$('done').hidden=true});
+for(const r of ['r-family','r-tutor'])$(r).addEventListener('change',show);
+for(const a of document.querySelectorAll('[data-role]'))a.addEventListener('click',()=>{$('r-'+a.dataset.role).click()});
+$('form').addEventListener('submit',e=>{
+  e.preventDefault();
+  const t=role()==='tutor',v=i=>$(i).value.trim();
+  const rows=t?[['Courses and tests',v('teach')],['Grades',v('levels')],['Availability',v('avail')],['Experience',v('more')]]
+              :[['Grade',v('grade')],['Course or test',v('subject')],['Sessions',v('place')],['Best times',v('times')],['Details',v('more')]];
+  const text=[t?"Hi, I'd like to apply to tutor.":"Hi, I'm looking for a tutor for my child.",'',...[['Name',v('name')],['Email',v('email')],...rows].filter(r=>r[1]).map(r=>r.join(': '))].join('\n');
+  $('msg').textContent=text;
+  $('mail').href='mailto:'+inbox+'?subject='+encodeURIComponent(t?'Tutor application':'Looking for a tutor')+'&body='+encodeURIComponent(text);
+  $('copy').textContent='Copy message';
+  $('done').hidden=false;$('done').focus();
+});
+$('copy').addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText($('msg').textContent);$('copy').textContent='Copied'}
+  catch{getSelection().selectAllChildren($('msg'));$('copy').textContent='Selected, now copy it'}
+});
+show();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
